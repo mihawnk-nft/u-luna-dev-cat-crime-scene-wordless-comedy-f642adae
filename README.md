@@ -36,3 +36,5 @@ python3 -P -s main.py   # writes /output/entry.png (1024×1024)
 ```
 
 Built for the make.fun **Cat Crime Scene: Wordless Comedy** bounty.
+
+Bounty page: https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae
